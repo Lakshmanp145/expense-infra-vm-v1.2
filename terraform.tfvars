@@ -15,9 +15,9 @@ admin_cidr = "49.238.51.208/32"
 # always allowed). E.g. a Prometheus server outside this VPC: ["198.51.100.7/32"]
 monitoring_cidrs = []
 
-mysql_repo_url    = "https://github.com/aiops-02/expense-mysql-v1.git"
-backend_repo_url  = "https://github.com/aiops-02/expense-backend-v1.git"
-frontend_repo_url = "https://github.com/aiops-02/expense-frontend-v1.git"
+mysql_repo_url    = "https://github.com/Lakshmanp145/expense-mysql-v1"
+backend_repo_url  = "https://github.com/Lakshmanp145/expense-backend-v1.git"
+frontend_repo_url = "https://github.com/Lakshmanp145/expense-frontend-v1.git"
 
 # Git branch to deploy.
 mysql_repo_ref    = "main"
